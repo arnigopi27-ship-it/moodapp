@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mood Generator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="card">
+
+        <h1>How are you feeling today?</h1>
+
+        <div class="buttons">
+            <button class="happy" onclick="setMood('happy')">😊 Happy</button>
+            <button class="sad" onclick="setMood('sad')">😢 Sad</button>
+            <button class="angry" onclick="setMood('angry')">😠 Angry</button>
+            <button class="tired" onclick="setMood('tired')">😴 Tired</button>
+        </div>
+
+        <p id="quote">Select your mood to see a message</p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
